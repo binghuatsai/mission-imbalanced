@@ -1,0 +1,9 @@
+{
+ "steps": 6000000,
+ "name": "b4_v2",
+ "envs": 8,
+ "tray": "plate",
+ "seed": 0,
+ "resume": null,
+ "env_version": 2
+}

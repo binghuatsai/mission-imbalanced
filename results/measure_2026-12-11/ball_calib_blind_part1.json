@@ -1,0 +1,77 @@
+[
+ {
+  "x_cm": -8,
+  "y_cm": -10,
+  "why": "skipped (not visible)"
+ },
+ {
+  "x_cm": -8,
+  "y_cm": -5,
+  "why": "skipped (not visible)"
+ },
+ {
+  "x_cm": -8,
+  "y_cm": 0,
+  "why": "skipped (not visible)"
+ },
+ {
+  "x_cm": -8,
+  "y_cm": 5,
+  "why": "skipped (not visible)"
+ },
+ {
+  "x_cm": -8,
+  "y_cm": 10,
+  "why": "skipped (not visible)"
+ },
+ {
+  "x_cm": -6,
+  "y_cm": -10,
+  "why": "skipped (not visible)"
+ },
+ {
+  "x_cm": -6,
+  "y_cm": -5,
+  "why": "touches the image border"
+ },
+ {
+  "x_cm": -6,
+  "y_cm": 0,
+  "why": "touches the image border"
+ },
+ {
+  "x_cm": -6,
+  "y_cm": 5,
+  "why": "touches the image border"
+ },
+ {
+  "x_cm": -6,
+  "y_cm": 10,
+  "why": "skipped (not visible)"
+ },
+ {
+  "x_cm": -3,
+  "y_cm": -10,
+  "why": "skipped (not visible)"
+ },
+ {
+  "x_cm": -3,
+  "y_cm": -5,
+  "why": "touches the image border"
+ },
+ {
+  "x_cm": -3,
+  "y_cm": 5,
+  "why": "skipped (not visible)"
+ },
+ {
+  "x_cm": -3,
+  "y_cm": 10,
+  "why": "skipped (not visible)"
+ },
+ {
+  "x_cm": 0,
+  "y_cm": -10,
+  "why": "skipped (not visible)"
+ }
+]

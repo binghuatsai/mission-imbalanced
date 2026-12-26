@@ -1,0 +1,11 @@
+{
+ "steps": 6000000,
+ "name": "b4_v3_np",
+ "envs": 5,
+ "tray": "plate",
+ "seed": 0,
+ "resume": null,
+ "env_version": 3,
+ "no_preview": true,
+ "gamma": null
+}

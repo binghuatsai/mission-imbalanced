@@ -1,0 +1,11 @@
+# 中文：模型只放報告用到的 weight；其他模擬輸出、虛擬環境、機器人上的校正檔都不進 repo
+sim/.venv/
+sim/out/*
+!sim/out/rl/
+code/ball_map.json
+code/ball_calib_points.json
+robot_files/jetauto_description/
+robot_files/jetauto_pro_expanded.urdf
+__pycache__/
+*.pyc
+.DS_Store
